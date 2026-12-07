@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-06T18:47:03Z",
+ "updatedAt": "2026-12-07T23:54:02Z",
  "counts": {
-  "total": 362,
-  "core": 87,
-  "related": 179,
-  "stretch": 96,
-  "newToday": 15,
+  "total": 358,
+  "core": 89,
+  "related": 174,
+  "stretch": 95,
+  "newToday": 5,
   "official": 80,
   "taiwan": 2
  },
@@ -13,8 +13,8 @@
   {
    "name": "SimplifyJobs",
    "ok": true,
-   "fetched": 297,
-   "kept": 297,
+   "fetched": 293,
+   "kept": 293,
    "error": "",
    "seconds": 0.4
   },
@@ -24,7 +24,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 0.1
+   "seconds": 1.1
   },
   {
    "name": "Intel",
@@ -32,7 +32,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Marvell",
@@ -56,7 +56,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Broadcom",
@@ -72,7 +72,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -88,7 +88,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cadence",
@@ -96,7 +96,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Altera",
@@ -104,7 +104,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "SiFive",
@@ -112,7 +112,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "NXP",
@@ -120,7 +120,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-   "seconds": 0.5
+   "seconds": 0.3
   },
   {
    "name": "Ambarella",
@@ -129,7 +129,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "name": "Ciena",
@@ -142,11 +142,11 @@
   {
    "name": "Qualcomm",
    "ok": true,
-   "fetched": 124,
+   "fetched": 123,
    "kept": 4,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 8.0
+   "seconds": 7.9
   },
   {
    "name": "Microsoft",
@@ -154,12 +154,12 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=intern&location=&start=0&sort_by=timestamp",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "AMD",
    "ok": true,
-   "fetched": 13,
+   "fetched": 7,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -172,7 +172,7 @@
    "kept": 1,
    "matchedSimplify": 4,
    "error": "",
-   "seconds": 5.2
+   "seconds": 4.5
   },
   {
    "name": "Google",
@@ -181,7 +181,7 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.2
+   "seconds": 2.3
   },
   {
    "name": "Apple",
@@ -190,25 +190,25 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.0
+   "seconds": 2.1
   },
   {
    "name": "Arm",
    "ok": true,
-   "fetched": 180,
+   "fetched": 179,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "name": "Texas Instruments",
    "ok": true,
    "fetched": 100,
-   "kept": 11,
+   "kept": 10,
    "matchedSimplify": 1,
    "error": "",
-   "seconds": 1.8
+   "seconds": 1.7
   },
   {
    "name": "onsemi",
@@ -217,12 +217,12 @@
    "kept": 0,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 1.7
+   "seconds": 1.3
   },
   {
    "name": "Western Digital",
    "ok": true,
-   "fetched": 81,
+   "fetched": 82,
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
@@ -235,12 +235,12 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Cirrus Logic",
    "ok": true,
-   "fetched": 129,
+   "fetched": 128,
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
@@ -262,16 +262,16 @@
    "kept": 3,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Tenstorrent (Greenhouse tenstorrent)",
    "ok": true,
-   "fetched": 140,
+   "fetched": 144,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Lightmatter (Greenhouse lightmatter)",
@@ -280,25 +280,25 @@
    "kept": 4,
    "matchedSimplify": 7,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "SambaNova (Greenhouse sambanovasystems)",
    "ok": true,
-   "fetched": 96,
+   "fetched": 100,
    "kept": 7,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Samsung Research America (Greenhouse samsungresearchamericainternship)",
    "ok": true,
-   "fetched": 9,
-   "kept": 0,
+   "fetched": 10,
+   "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "xAI (Greenhouse xai)",
@@ -306,16 +306,16 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Anthropic (Greenhouse anthropic)",
    "ok": true,
-   "fetched": 667,
+   "fetched": 677,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Etched",
@@ -329,7 +329,7 @@
   {
    "name": "d-Matrix",
    "ok": true,
-   "fetched": 42,
+   "fetched": 40,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -338,11 +338,11 @@
   {
    "name": "MatX",
    "ok": true,
-   "fetched": 38,
+   "fetched": 39,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cerebras",
@@ -356,7 +356,7 @@
   {
    "name": "OpenAI",
    "ok": true,
-   "fetched": 884,
+   "fetched": 886,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
