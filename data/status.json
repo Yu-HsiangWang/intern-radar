@@ -1,11 +1,11 @@
 {
- "updatedAt": "2026-12-11T03:38:52Z",
+ "updatedAt": "2026-12-12T03:30:04Z",
  "counts": {
-  "total": 373,
-  "core": 88,
-  "related": 189,
-  "stretch": 96,
-  "newToday": 12,
+  "total": 377,
+  "core": 90,
+  "related": 192,
+  "stretch": 95,
+  "newToday": 13,
   "official": 80,
   "taiwan": 2
  },
@@ -13,8 +13,8 @@
   {
    "name": "SimplifyJobs",
    "ok": true,
-   "fetched": 309,
-   "kept": 309,
+   "fetched": 313,
+   "kept": 313,
    "error": "",
    "seconds": 0.5
   },
@@ -32,7 +32,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-   "seconds": 0.1
+   "seconds": 0.9
   },
   {
    "name": "Marvell",
@@ -72,7 +72,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -142,29 +142,28 @@
   {
    "name": "Qualcomm",
    "ok": true,
-   "fetched": 125,
+   "fetched": 129,
    "kept": 4,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 8.5
+   "seconds": 8.3
   },
   {
    "name": "Microsoft",
-   "ok": true,
-   "fetched": 114,
+   "ok": false,
+   "fetched": 0,
    "kept": 0,
-   "matchedSimplify": 0,
-   "error": "",
-   "seconds": 7.3
+   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=intern&location=&start=0&sort_by=timestamp",
+   "seconds": 0.3
   },
   {
    "name": "AMD",
    "ok": true,
-   "fetched": 6,
+   "fetched": 5,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "name": "Amazon",
@@ -173,7 +172,7 @@
    "kept": 1,
    "matchedSimplify": 5,
    "error": "",
-   "seconds": 5.4
+   "seconds": 4.6
   },
   {
    "name": "Google",
@@ -182,7 +181,7 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.1
+   "seconds": 2.0
   },
   {
    "name": "Apple",
@@ -191,16 +190,16 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.0
+   "seconds": 2.1
   },
   {
    "name": "Arm",
    "ok": true,
-   "fetched": 171,
+   "fetched": 172,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.7
+   "seconds": 2.1
   },
   {
    "name": "Texas Instruments",
@@ -209,7 +208,7 @@
    "kept": 9,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 1.5
+   "seconds": 2.0
   },
   {
    "name": "onsemi",
@@ -218,16 +217,16 @@
    "kept": 0,
    "matchedSimplify": 1,
    "error": "",
-   "seconds": 1.7
+   "seconds": 2.1
   },
   {
    "name": "Western Digital",
    "ok": true,
-   "fetched": 81,
+   "fetched": 80,
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "name": "Sandisk",
@@ -245,12 +244,12 @@
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 0.8
+   "seconds": 1.0
   },
   {
    "name": "Astera Labs (Greenhouse asteraearlycareer2027)",
    "ok": true,
-   "fetched": 71,
+   "fetched": 70,
    "kept": 17,
    "matchedSimplify": 0,
    "error": "",
@@ -268,7 +267,7 @@
   {
    "name": "Tenstorrent (Greenhouse tenstorrent)",
    "ok": true,
-   "fetched": 142,
+   "fetched": 140,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -277,7 +276,7 @@
   {
    "name": "Lightmatter (Greenhouse lightmatter)",
    "ok": true,
-   "fetched": 86,
+   "fetched": 85,
    "kept": 4,
    "matchedSimplify": 7,
    "error": "",
@@ -286,7 +285,7 @@
   {
    "name": "SambaNova (Greenhouse sambanovasystems)",
    "ok": true,
-   "fetched": 98,
+   "fetched": 97,
    "kept": 7,
    "matchedSimplify": 0,
    "error": "",
@@ -312,7 +311,7 @@
   {
    "name": "Anthropic (Greenhouse anthropic)",
    "ok": true,
-   "fetched": 705,
+   "fetched": 717,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -325,7 +324,7 @@
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "d-Matrix",
@@ -348,7 +347,7 @@
   {
    "name": "Cerebras",
    "ok": true,
-   "fetched": 112,
+   "fetched": 113,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -357,11 +356,11 @@
   {
    "name": "OpenAI",
    "ok": true,
-   "fetched": 902,
+   "fetched": 905,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.3
   }
  ]
 }
