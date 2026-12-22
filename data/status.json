@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-21T19:53:36Z",
+ "updatedAt": "2026-12-22T17:38:33Z",
  "counts": {
-  "total": 386,
+  "total": 388,
   "core": 92,
-  "related": 189,
-  "stretch": 105,
-  "newToday": 2,
-  "official": 72,
+  "related": 192,
+  "stretch": 104,
+  "newToday": 11,
+  "official": 71,
   "taiwan": 1
  },
  "sources": [
   {
    "name": "SimplifyJobs",
    "ok": true,
-   "fetched": 331,
-   "kept": 331,
+   "fetched": 334,
+   "kept": 334,
    "error": "",
-   "seconds": 0.5
+   "seconds": 1.1
   },
   {
    "name": "NVIDIA",
@@ -24,7 +24,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 0.1
+   "seconds": 4.3
   },
   {
    "name": "Intel",
@@ -68,11 +68,12 @@
   },
   {
    "name": "Samsung Semiconductor",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-   "seconds": 0.5
+   "ok": true,
+   "fetched": 42,
+   "kept": 1,
+   "matchedSimplify": 0,
+   "error": "",
+   "seconds": 5.4
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -119,7 +120,7 @@
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
+   "error": "HTTPError: 422 Client Error: Unprocessable Entity for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
    "seconds": 0.6
   },
   {
@@ -142,11 +143,11 @@
   {
    "name": "Qualcomm",
    "ok": true,
-   "fetched": 126,
+   "fetched": 124,
    "kept": 3,
    "matchedSimplify": 1,
    "error": "",
-   "seconds": 7.4
+   "seconds": 7.3
   },
   {
    "name": "Microsoft",
@@ -154,15 +155,15 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=intern&location=&start=0&sort_by=timestamp",
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "name": "AMD",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f3facf9dd90>, 'Connection to car",
-   "seconds": 90.3
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fbc18178620>, 'Connection to car",
+   "seconds": 90.2
   },
   {
    "name": "Amazon",
@@ -171,7 +172,7 @@
    "kept": 1,
    "matchedSimplify": 5,
    "error": "",
-   "seconds": 4.4
+   "seconds": 4.8
   },
   {
    "name": "Google",
@@ -180,16 +181,16 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.3
+   "seconds": 2.2
   },
   {
    "name": "Apple",
    "ok": true,
-   "fetched": 25,
+   "fetched": 26,
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "name": "Arm",
@@ -198,16 +199,16 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.5
+   "seconds": 1.3
   },
   {
    "name": "Texas Instruments",
    "ok": true,
    "fetched": 100,
-   "kept": 2,
+   "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.8
+   "seconds": 1.7
   },
   {
    "name": "onsemi",
@@ -216,7 +217,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.6
+   "seconds": 1.8
   },
   {
    "name": "Western Digital",
@@ -225,7 +226,7 @@
    "kept": 0,
    "matchedSimplify": 1,
    "error": "",
-   "seconds": 0.4
+   "seconds": 0.8
   },
   {
    "name": "Sandisk",
@@ -248,7 +249,7 @@
   {
    "name": "Astera Labs (Greenhouse asteraearlycareer2027)",
    "ok": true,
-   "fetched": 67,
+   "fetched": 66,
    "kept": 16,
    "matchedSimplify": 0,
    "error": "",
@@ -275,8 +276,8 @@
   {
    "name": "Lightmatter (Greenhouse lightmatter)",
    "ok": true,
-   "fetched": 82,
-   "kept": 4,
+   "fetched": 80,
+   "kept": 3,
    "matchedSimplify": 7,
    "error": "",
    "seconds": 0.1
@@ -284,7 +285,7 @@
   {
    "name": "SambaNova (Greenhouse sambanovasystems)",
    "ok": true,
-   "fetched": 97,
+   "fetched": 98,
    "kept": 7,
    "matchedSimplify": 0,
    "error": "",
@@ -297,7 +298,7 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "xAI (Greenhouse xai)",
@@ -310,7 +311,7 @@
   {
    "name": "Anthropic (Greenhouse anthropic)",
    "ok": true,
-   "fetched": 722,
+   "fetched": 729,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -341,12 +342,12 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cerebras",
    "ok": true,
-   "fetched": 110,
+   "fetched": 108,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -355,11 +356,11 @@
   {
    "name": "OpenAI",
    "ok": true,
-   "fetched": 897,
+   "fetched": 893,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.6
   }
  ]
 }
