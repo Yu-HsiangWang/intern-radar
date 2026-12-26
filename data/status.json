@@ -1,22 +1,22 @@
 {
- "updatedAt": "2026-12-25T17:18:06Z",
+ "updatedAt": "2026-12-26T16:32:07Z",
  "counts": {
-  "total": 403,
-  "core": 94,
-  "related": 201,
-  "stretch": 108,
-  "newToday": 13,
-  "official": 71,
+  "total": 433,
+  "core": 98,
+  "related": 217,
+  "stretch": 118,
+  "newToday": 29,
+  "official": 78,
   "taiwan": 1
  },
  "sources": [
   {
    "name": "SimplifyJobs",
    "ok": true,
-   "fetched": 349,
-   "kept": 349,
+   "fetched": 372,
+   "kept": 372,
    "error": "",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "name": "NVIDIA",
@@ -24,15 +24,16 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 0.1
+   "seconds": 10.9
   },
   {
    "name": "Intel",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 43,
    "kept": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs",
-   "seconds": 0.1
+   "matchedSimplify": 0,
+   "error": "",
+   "seconds": 5.3
   },
   {
    "name": "Marvell",
@@ -40,7 +41,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs",
-   "seconds": 0.1
+   "seconds": 2.4
   },
   {
    "name": "Micron",
@@ -48,15 +49,16 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-   "seconds": 0.1
+   "seconds": 6.8
   },
   {
    "name": "Analog Devices",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 0.1
+   "ok": true,
+   "fetched": 87,
+   "kept": 6,
+   "matchedSimplify": 3,
+   "error": "",
+   "seconds": 10.9
   },
   {
    "name": "Broadcom",
@@ -72,7 +74,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -88,7 +90,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://globalfoundries.wd1.myworkdayjobs.com/wday/cxs/globalfoundries/External/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Cadence",
@@ -112,7 +114,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sifive.wd1.myworkdayjobs.com/wday/cxs/sifive/sifivecareers/jobs",
-   "seconds": 0.7
+   "seconds": 0.1
   },
   {
    "name": "NXP",
@@ -120,7 +122,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nxp.wd3.myworkdayjobs.com/wday/cxs/nxp/careers/jobs",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Ambarella",
@@ -129,15 +131,16 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.9
+   "seconds": 1.1
   },
   {
    "name": "Ciena",
-   "ok": false,
-   "fetched": 0,
+   "ok": true,
+   "fetched": 3,
    "kept": 0,
-   "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs",
-   "seconds": 0.1
+   "matchedSimplify": 0,
+   "error": "",
+   "seconds": 1.3
   },
   {
    "name": "Qualcomm",
@@ -146,23 +149,23 @@
    "kept": 3,
    "matchedSimplify": 1,
    "error": "",
-   "seconds": 7.3
+   "seconds": 8.0
   },
   {
    "name": "Microsoft",
    "ok": true,
-   "fetched": 115,
+   "fetched": 113,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 7.2
+   "seconds": 6.4
   },
   {
    "name": "AMD",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7fdbe0cd3860>, 'Connection to car",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f95b48dadb0>, 'Connection to car",
    "seconds": 90.2
   },
   {
@@ -172,7 +175,7 @@
    "kept": 1,
    "matchedSimplify": 5,
    "error": "",
-   "seconds": 4.7
+   "seconds": 4.8
   },
   {
    "name": "Google",
@@ -181,7 +184,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.9
+   "seconds": 2.3
   },
   {
    "name": "Apple",
@@ -190,7 +193,7 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.4
+   "seconds": 2.3
   },
   {
    "name": "Arm",
@@ -199,7 +202,7 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.2
+   "seconds": 1.2
   },
   {
    "name": "Texas Instruments",
@@ -208,7 +211,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.6
   },
   {
    "name": "onsemi",
@@ -217,7 +220,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.5
+   "seconds": 1.9
   },
   {
    "name": "Western Digital",
@@ -244,13 +247,13 @@
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 0.8
+   "seconds": 1.3
   },
   {
    "name": "Astera Labs (Greenhouse asteraearlycareer2027)",
    "ok": true,
-   "fetched": 65,
-   "kept": 16,
+   "fetched": 66,
+   "kept": 17,
    "matchedSimplify": 0,
    "error": "",
    "seconds": 0.2
@@ -311,7 +314,7 @@
   {
    "name": "Anthropic (Greenhouse anthropic)",
    "ok": true,
-   "fetched": 736,
+   "fetched": 737,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -333,7 +336,7 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "MatX",
@@ -360,7 +363,7 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.3
+   "seconds": 0.4
   }
  ]
 }
