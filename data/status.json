@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-29T18:10:46Z",
+ "updatedAt": "2026-12-30T22:55:45Z",
  "counts": {
-  "total": 432,
-  "core": 96,
-  "related": 215,
-  "stretch": 121,
+  "total": 435,
+  "core": 95,
+  "related": 217,
+  "stretch": 123,
   "newToday": 6,
-  "official": 68,
+  "official": 72,
   "taiwan": 1
  },
  "sources": [
@@ -16,7 +16,7 @@
    "fetched": 380,
    "kept": 380,
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.4
   },
   {
    "name": "NVIDIA",
@@ -24,7 +24,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "seconds": 1.0
+   "seconds": 0.1
   },
   {
    "name": "Intel",
@@ -48,7 +48,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://micron.wd1.myworkdayjobs.com/wday/cxs/micron/External/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Analog Devices",
@@ -56,7 +56,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://analogdevices.wd1.myworkdayjobs.com/wday/cxs/analogdevices/External/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Broadcom",
@@ -64,7 +64,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Samsung Semiconductor",
@@ -72,7 +72,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs",
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "name": "Hewlett Packard Enterprise",
@@ -80,7 +80,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/jobsathpe/jobs",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "GlobalFoundries",
@@ -96,7 +96,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Altera",
@@ -104,7 +104,7 @@
    "fetched": 0,
    "kept": 0,
    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://altera.wd1.myworkdayjobs.com/wday/cxs/altera/altera/jobs",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "SiFive",
@@ -129,7 +129,7 @@
    "kept": 1,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 1.3
+   "seconds": 1.0
   },
   {
    "name": "Ciena",
@@ -141,11 +141,12 @@
   },
   {
    "name": "Qualcomm",
-   "ok": false,
-   "fetched": 0,
-   "kept": 0,
-   "error": "HTTPError: 429 Client Error: TOO MANY REQUESTS for url: https://careers.qualcomm.com/api/pcsx/search?domain=qualcomm.com&query=intern&location=&start=0&sort_by=timestamp",
-   "seconds": 0.2
+   "ok": true,
+   "fetched": 114,
+   "kept": 3,
+   "matchedSimplify": 1,
+   "error": "",
+   "seconds": 6.6
   },
   {
    "name": "Microsoft",
@@ -154,14 +155,14 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 6.5
+   "seconds": 6.7
   },
   {
    "name": "AMD",
    "ok": false,
    "fetched": 0,
    "kept": 0,
-   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f857244ce60>, 'Connection to car",
+   "error": "ConnectTimeout: HTTPSConnectionPool(host='careers.amd.com', port=443): Max retries exceeded with url: /api/jobs?keywords=intern&page=1&limit=100&sortBy=posted_date&descending=true (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers.amd.com', port=443) at 0x7f655e731820>, 'Connection to car",
    "seconds": 90.1
   },
   {
@@ -171,7 +172,7 @@
    "kept": 1,
    "matchedSimplify": 5,
    "error": "",
-   "seconds": 4.6
+   "seconds": 4.0
   },
   {
    "name": "Google",
@@ -189,7 +190,7 @@
    "kept": 2,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.0
+   "seconds": 2.3
   },
   {
    "name": "Arm",
@@ -198,7 +199,7 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 2.4
+   "seconds": 2.3
   },
   {
    "name": "Texas Instruments",
@@ -239,7 +240,7 @@
   {
    "name": "Cirrus Logic",
    "ok": true,
-   "fetched": 123,
+   "fetched": 124,
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
@@ -248,11 +249,11 @@
   {
    "name": "Astera Labs (Greenhouse asteraearlycareer2027)",
    "ok": true,
-   "fetched": 65,
+   "fetched": 66,
    "kept": 17,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Tenstorrent (Greenhouse tenstorrentuniversity)",
@@ -270,21 +271,21 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.6
+   "seconds": 0.1
   },
   {
    "name": "Lightmatter (Greenhouse lightmatter)",
    "ok": true,
-   "fetched": 78,
+   "fetched": 77,
    "kept": 3,
    "matchedSimplify": 7,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "SambaNova (Greenhouse sambanovasystems)",
    "ok": true,
-   "fetched": 98,
+   "fetched": 97,
    "kept": 7,
    "matchedSimplify": 0,
    "error": "",
@@ -297,7 +298,7 @@
    "kept": 3,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "xAI (Greenhouse xai)",
@@ -310,7 +311,7 @@
   {
    "name": "Anthropic (Greenhouse anthropic)",
    "ok": true,
-   "fetched": 737,
+   "fetched": 735,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
@@ -323,7 +324,7 @@
    "kept": 6,
    "matchedSimplify": 2,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "d-Matrix",
@@ -350,12 +351,12 @@
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "OpenAI",
    "ok": true,
-   "fetched": 874,
+   "fetched": 875,
    "kept": 0,
    "matchedSimplify": 0,
    "error": "",
